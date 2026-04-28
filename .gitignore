@@ -1,0 +1,2 @@
+# 1. .gitignore file banao
+echo "node_modules/" > .gitignore
